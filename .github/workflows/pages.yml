@@ -1,6 +1,11 @@
 name: Deploy Dream Repair Shop
 on:
   workflow_dispatch:
+    inputs:
+      release_tag:
+        description: WebGL release tag to deploy
+        required: true
+        default: chapter-1-v4.0.1
 
 permissions:
   contents: read
@@ -22,8 +27,9 @@ jobs:
       - name: Download the native Unity WebGL build
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
         run: |
-          gh release download chapter-1 -R "$GITHUB_REPOSITORY" -p DreamRepairShop_WebGL.zip -O build.zip
+          gh release download "$RELEASE_TAG" -R "$GITHUB_REPOSITORY" -p DreamRepairShop_WebGL.zip -O build.zip
           unzip -q build.zip -d site
           test -f site/index.html
           touch site/.nojekyll
