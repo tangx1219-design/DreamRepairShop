@@ -1,0 +1,163 @@
+/* Edit copy and metadata here. Pair order is [English, Chinese].
+   All images are relative to website/assets/. Drop files in place to enable them.
+   Publish only approved aggregate research findings, never participant data. */
+window.DreamRepairSite = {
+  project: {
+    version: 'V4.0.4',
+    engine: '6000.6.1f1',
+    home: 'https://tangx1219-design.github.io/DreamRepairShop/',
+    play: 'https://tangx1219-design.github.io/DreamRepairShop/play.html',
+    repo: 'https://github.com/tangx1219-design/DreamRepairShop',
+    team: 'Attention Dive',
+    course: ['CSS5190 — Game Your Psychology: AI, Creativity & Mental Health', 'CSS5190 — 游戏心理学：AI、创造力与心理健康'],
+    institution: ['The Chinese University of Hong Kong, Shenzhen', '香港中文大学（深圳）'],
+  },
+  ui: {
+    name: ['Dream Repair Shop', '梦境修补店'],
+    chapter: ['Chapter 1 — A Promise on a Rainy Night', '第一章 · 雨夜的约定'],
+    nav: [['Home', '首页'], ['Game', '游戏介绍'], ['Mindfulness', '正念教学'], ['Development', '设计开发'], ['Research', '研究成果'], ['Team', '关于我们']],
+    play: ['Play Now', '开始试玩'],
+    explore: ['Explore the Project', '了解项目'],
+    skip: ['Skip to content', '跳至正文'],
+    top: ['Back to top', '返回顶部'],
+    language: ['Site language', '网站语言'],
+    navigation: ['Main navigation', '主导航'],
+    zoom: ['Enlarge image', '放大图片'],
+    close: ['Close image', '关闭图片'],
+    preview: ['Media preview', '素材预览'],
+    watch: ['Watch Gameplay Video', '观看游戏演示'],
+    sections: {
+      game: ['About the Game', '关于游戏'], mindfulness: ['Mindfulness', '正念教学'],
+      gameplay: ['Gameplay', '游戏玩法'], development: ['Design Process', '设计过程'],
+      technical: ['Technical Implementation', '技术实现'], research: ['Research & Findings', '研究与发现'],
+      team: ['Our Team', '团队介绍'], play: ['Play Now', '游戏试玩'],
+    },
+  },
+  hero: {
+    kicker: ['A MINDFULNESS LEARNING GAME', '一款正念学习严肃游戏'],
+    line: ['Notice. Allow. Return.', '留意。允许。回来。'],
+    intro: ['Explore a world of forgotten memories, meaningful puzzles, and mindful moments.', '在遗忘的记忆、富有故事感的谜题与正念时刻中，开启一段探索之旅。'],
+    details: ['2D Narrative Puzzle · Unity 6 · {version} · English / Chinese', '二维叙事解谜 · Unity 6 · {version} · 中英双语'],
+  },
+  about: {
+    title: ['A Story of Mindful Moments', '在故事中体验正念'],
+    copy: [
+      ['Dream Repair Shop is a single-player narrative puzzle serious game designed to introduce mindfulness strategies through interactive storytelling.', '《梦境修补店》是一款通过互动叙事介绍正念策略的单人叙事解谜严肃游戏。'],
+      ['Players explore familiar spaces, uncover forgotten memories, solve puzzles, and participate in guided mindfulness exercises.', '玩家在熟悉的场景中展开探索，寻找遗忘的记忆、完成解谜机关，并参与情境式正念练习。'],
+      ['Rather than presenting mindfulness solely through written explanations, the game creates opportunities to notice present-moment experiences, allow thoughts and feelings to arise without judgment, and gently redirect attention.', '游戏不局限于通过文字讲解正念，而是创造实际练习机会，引导玩家觉察当下体验、以非评判的态度接纳想法与感受，并温和地重新定向注意力。'],
+      ['Our goal is to make introductory mindfulness learning more approachable through meaningful interactions embedded in a narrative game.', '我们的目标是通过融入叙事游戏的有意义交互，让初步的正念学习更加容易理解和参与。'],
+    ],
+  },
+  mindfulness: {
+    title: ['Notice → Allow → Return', '留意 → 允许 → 回来'],
+    items: [
+      {name: ['Notice', '留意'], term: ['Awareness', '觉察'], media: 'notice', copy: [
+        ['Notice what is happening in the present moment, including sounds, sensations, thoughts, and feelings.', '留意当下正在发生的体验，包括声音、感受、想法与情绪。'],
+        ['In the game, players are invited to listen to rain, notice the ticking of a clock, and observe changes in their surroundings.', '游戏引导玩家聆听雨声、觉察闹钟的滴答声，并观察周围环境的变化。'],
+      ]},
+      {name: ['Allow', '允许'], term: ['Non-judgmental Acceptance', '非评判性接纳'], media: 'allow', copy: [
+        ['Allow thoughts and feelings to arise without immediately judging or trying to remove them.', '允许想法与感受自然出现，不急于评判或试图消除它们。'],
+        ['Interactive practices such as observing passing thought clouds provide opportunities to experience this attitude.', '念如浮云等互动练习为玩家提供体验这种态度的机会。'],
+      ]},
+      {name: ['Return', '回来'], term: ['Attention Redirection', '注意力重定向'], media: 'return', copy: [
+        ['When attention wanders, gently bring it back to a chosen object of focus.', '当注意力走神时，温和地将其带回选定的觉察对象。'],
+        ['The game introduces this strategy through guided practices, such as returning attention to the next ticking sound.', '游戏通过情境式引导练习介绍这一策略，例如将注意力重新带回下一声滴答。'],
+      ]},
+    ],
+    note: ['These activities provide opportunities to practice mindfulness strategies. Completing an activity does not necessarily demonstrate mastery of the strategy.', '这些活动为玩家提供正念策略的练习机会。完成游戏活动并不必然代表玩家已经掌握相应策略。'],
+  },
+  gameplay: [
+    {title: ['Narrative Exploration', '叙事探索'], copy: ['Explore familiar spaces and discover objects connected to forgotten memories.', '探索熟悉的场景，发现与遗忘记忆相关的物品。'], media: 'exploration'},
+    {title: ['Puzzle Solving', '解谜机关'], copy: ['Investigate clues and solve interactive, multi-stage puzzles.', '调查线索，完成具有多个交互阶段的解谜机关。'], media: 'puzzle'},
+    {title: ['Mindfulness Practice', '正念练习'], copy: ['Engage with guided exercises designed around the three mindfulness strategies.', '参与围绕三种正念策略设计的引导式练习。'], media: 'practice'},
+    {title: ['Contextual Learning', '情境式学习'], copy: ['Experience mindfulness activities connected to moments in the story.', '在与故事情境相关的时刻体验正念教学。'], media: 'contextual'},
+    {title: ['Character Interaction', '角色互动'], copy: ['Discover the relationship between the girl, the repair shop, and a familiar little cat.', '探索小女孩、梦境修补店与一只熟悉的小猫之间的联系。'], media: 'character'},
+    {title: ['Learning Reflection', '学习回顾'], copy: ['Revisit available practices through the Mindfulness Hourglass and review strategies in the journal.', '通过正念沙漏重新进入已开放的练习，并在手帐中回顾相关策略。'], media: 'reflection'},
+  ],
+  development: {
+    summary: ['Early mindfulness instruction was relatively separate. Feedback helped the team connect exercises more closely to the story, player actions, and puzzle flow.', '早期的正念教学相对独立。团队根据反馈迭代，让练习与故事情境、玩家操作及解谜过程更紧密地衔接。'],
+    stages: [
+      [['Concept & Psychological Foundation', '概念与心理学基础'], ['Define the learning objectives and develop the narrative puzzle game concept.', '确定正念学习目标，并建立叙事解谜游戏概念。']],
+      [['Initial Prototype', '初始原型'], ['Build the initial story, scenes, interaction flow, and puzzle mechanics.', '建立故事、场景、基础交互流程及解谜机制。']],
+      [['Mindfulness Integration', '正念融合'], ['Refine the connection between mindfulness learning, narrative situations, and gameplay based on feedback.', '根据反馈强化正念教学、故事情境与游戏玩法之间的联系。']],
+      [['Unity Implementation', 'Unity 实现'], ['Implement the game systems, interactive practices, bilingual interfaces, and media playback in Unity.', '完成游戏系统、互动练习、双语界面及音视频播放。']],
+      [['Playtesting & Refinement', '试玩与优化'], ['Identify and address issues in usability, localization, layout, interaction, and technical delivery.', '发现并修复易用性、本地化、布局、交互及技术交付问题。']],
+      [['Final Release', '正式发布'], ['Deliver the playable Chapter 1 in macOS and WebGL formats. Version 4.0.4 was finalized on December 9, 2026.', '完成第一章 macOS 及 WebGL 版本交付，并于 2026 年 12 月 9 日冻结 V4.0.4 版本。']],
+    ],
+  },
+  technical: {
+    title: ['Built in Unity', '基于 Unity 开发'],
+    copy: [
+      ['Dream Repair Shop was developed using Unity 6000.6.1f1 and C#.', '《梦境修补店》使用 Unity 6000.6.1f1 与 C# 开发。'],
+      ['Its core controller, DreamChapterGame, manages shared chapter state and coordinates narrative progression, puzzle interactions, mindfulness activities, player feedback, inventory, and interface updates.', '核心控制器 DreamChapterGame 管理共享章节状态，并协调剧情推进、机关交互、正念练习、玩家反馈、物品系统及界面更新。'],
+      ['The game supports bilingual interfaces, audio and video playback, and persistent game progress. The same Unity source project is used for the macOS and WebGL releases.', '游戏支持双语界面、音视频播放及游戏进度保存。macOS 与 WebGL 版本均基于同一份 Unity 源工程构建。'],
+    ],
+    stack: ['Unity 6', 'C#', 'TextMeshPro', 'WebGL', 'GitHub Pages'],
+    aiTitle: ['AI-assisted development', 'AI 辅助开发'],
+    ai: ['AI tools supported parts of the development process, including code review, layout, localization, debugging, and release checks. The game runs on authored program logic.', 'AI 工具辅助了源码核对、界面排版、本地化、调试及发布核验。游戏运行由预先编写的程序逻辑控制。'],
+  },
+  research: {
+    title: ['Evaluating Mindfulness Learning', '评估正念学习'],
+    intro: ['The evaluation examines how players understand and recall mindfulness strategies, how their attention-task patterns change, and how they perceive the integration of mindfulness into gameplay.', '本研究关注玩家对正念策略的理解与回忆、注意力任务表现的变化，以及玩家对正念教学与游戏玩法融合程度的评价。'],
+    method: ['Exploratory single-group pre–post evaluation', '探索性单组前后测研究'],
+    platform: ['The evaluation uses a separate local HTML experiment platform (V1.3). The public Unity game is V4.0.4. Measurement details follow the final research report.', '研究采用独立的 HTML 本地实验平台（V1.3）。公开试玩为 Unity 正式游戏 V4.0.4。测量细节以最终研究报告为准。'],
+    steps: [['Pre-game Assessment', '游戏前测'], ['Gameplay', '游戏体验'], ['Post-game Assessment', '游戏后测']],
+    pending: ['Final study results have not yet been added to this website.', '最终研究结果尚未加入本网站。'],
+    limited: ['The remaining study results have not yet been added.', '其余研究结果尚未加入本网站。'],
+    limitTitle: ['Research limitations', '研究局限'],
+    limits: ['The exploratory single-group design does not establish causal effectiveness. The evaluation is limited to the implemented chapter and the available participant sample. Further controlled studies and longer-term assessments would be needed to evaluate learning effects more rigorously.', '探索性单组研究设计无法建立严格的因果推断。本研究受已实现游戏章节及实际参与者样本的限制。未来需要开展更严格的对照研究及长期评估，以进一步检验学习效果。'],
+    sampleLabel: ['Sample size', '样本量'],
+    // Fill both languages with approved findings. The chart is optional.
+    questions: [
+      {id: 'RQ1', topic: ['Mindfulness Strategy Learning', '正念策略学习'], resultTitle: ['', ''], finding: ['', ''], sample: null, statistics: ['', ''], interpretation: ['', ''], media: 'rq1'},
+      {id: 'RQ2', topic: ['Attention Task and State', '注意力任务及状态'], resultTitle: ['', ''], finding: ['', ''], sample: null, statistics: ['', ''], interpretation: ['', ''], media: 'rq2'},
+      {id: 'RQ3', topic: ['Teaching Integration and Game Experience', '教学融合与游戏体验'], resultTitle: ['', ''], finding: ['', ''], sample: null, statistics: ['', ''], interpretation: ['', ''], media: 'rq3'},
+    ],
+  },
+  team: {
+    title: ['Meet Attention Dive', '认识 Attention Dive 团队'],
+    intro: ['Attention Dive is the team behind Dream Repair Shop, a course project exploring how interactive storytelling and game design can support introductory mindfulness learning.', 'Attention Dive 是《梦境修补店》的创作团队。我们通过这一课程项目探索互动叙事与游戏设计如何支持初步的正念学习。'],
+    members: [
+      {name: ['Tang Xuan', '唐炫'], initials: 'TX', media: 'tang', contribution: ['', '']},
+      {name: ['Bai Jiarun', '白佳润'], initials: 'BJ', media: 'bai', contribution: ['', '']},
+    ],
+  },
+  closing: {
+    line: ['Your story begins on a rainy night.', '你的故事，从一个雨夜开始。'],
+    title: ['Play Dream Repair Shop', '开始试玩《梦境修补店》'],
+    details: ['Desktop browser · Keyboard and mouse · English / Chinese · {version}', '桌面浏览器 · 键盘与鼠标 · 中英双语 · {version}'],
+    note: ['The first launch may take some time while game resources are downloaded. A desktop browser and a stable internet connection are recommended.', '首次启动需要下载游戏资源，可能需要一定时间。建议使用桌面浏览器及稳定的网络连接。'],
+  },
+  video: {url: '', title: ['', ''], description: ['', ''], media: 'video'},
+  footer: {
+    course: ['CSS5190 Final Project · CUHK-Shenzhen · 2026', 'CSS5190 课程项目 · 香港中文大学（深圳）· 2026'],
+    version: ['Game Version: {version}', '游戏版本：{version}'],
+    note: ['This course project is an educational game. It does not provide psychological diagnosis or treatment.', '本游戏为课程教育项目，不提供心理诊断或治疗。'],
+  },
+  // Format: [file, ratio, bilingual caption, bilingual alt text].
+  // Optional fifth/sixth values are Chinese image path and English image path overrides, if needed later.
+  assets: {
+    background: ['hero/background.png', 'wide', ['Rainy-night exterior', '雨夜房屋外景'], ['Pixel-art repair shop on a rainy night', '像素风雨夜修补店外景']],
+    logo: ['hero/logo.png', 'native', ['Game logo', '游戏标识'], ['Dream Repair Shop logo', '梦境修补店标识']],
+    story: ['story/story_scene.webp', 'wide', ['A scene from Chapter 1', '第一章游戏场景'], ['Scene from Chapter 1 of Dream Repair Shop', '梦境修补店第一章游戏场景']],
+    characters: ['story/characters.webp', 'wide', ['The girl and Little Tiger', '小女孩与小马虎'], ['The girl and her cat in Dream Repair Shop', '梦境修补店的小女孩与她的猫']],
+    notice: ['mindfulness/notice.webp', 'wide', ['Sound awareness exercise', '声音觉察练习'], ['The in-game sound awareness exercise', '游戏内声音觉察练习画面']],
+    allow: ['mindfulness/allow.webp', 'wide', ['Thought Clouds exercise', '念如浮云练习'], ['Thought Clouds mindfulness practice interface', '念如浮云正念练习界面']],
+    return: ['mindfulness/return.webp', 'wide', ['Attention redirection exercise', '注意力重定向练习'], ['A mindfulness prompt to return attention to a sound', '提示将注意力带回声音的正念练习']],
+    exploration: ['gameplay/exploration.webp', 'wide', ['Exploring the scene', '场景探索'], ['A scene being explored by the player', '玩家正在探索的游戏场景']],
+    puzzle: ['gameplay/puzzle.webp', 'wide', ['A multi-stage puzzle', '多阶段解谜机关'], ['Interactive puzzle screen', '交互解谜机关界面']],
+    practice: ['gameplay/practice.webp', 'wide', ['A guided mindfulness practice', '引导式正念练习'], ['Guided mindfulness gameplay screen', '引导式正念小游戏画面']],
+    contextual: ['gameplay/contextual.webp', 'wide', ['Learning within the story', '从剧情情境中学习'], ['Mindfulness instruction during a story moment', '故事情节中的正念引导界面']],
+    character: ['gameplay/character.webp', 'wide', ['Meeting Little Tiger', '与小马虎相遇'], ['The girl interacting with Little Tiger', '小女孩与小马虎互动']],
+    reflection: ['gameplay/reflection.webp', 'wide', ['Reviewing mindfulness strategies', '回顾正念策略'], ['A mindfulness review interface', '正念策略回顾界面']],
+    early: ['development/early_prototype.webp', 'wide', ['Early prototype', '早期原型'], ['Early Dream Repair Shop prototype', '梦境修补店的早期原型']],
+    final: ['development/final_version.webp', 'wide', ['Final version', '最终版'], ['Dream Repair Shop V4.0.4', '梦境修补店 V4.0.4']],
+    architecture: ['technical/system_architecture.png', 'native', ['System architecture of Dream Repair Shop', '《梦境修补店》系统架构'], ['Diagram of the chapter controller, gameplay systems, interface, saved progress, and release pipeline', '展示章节控制器、玩法系统、界面、存档及发布流程的架构图']],
+    rq1: ['research/rq1.png', 'native', ['', ''], ['Chart of mindfulness strategy learning results', '正念策略学习结果图表']],
+    rq2: ['research/rq2.png', 'native', ['', ''], ['Chart of attention task and state results', '注意力任务及状态结果图表']],
+    rq3: ['research/rq3.png', 'native', ['', ''], ['Chart of teaching integration and game experience results', '教学融合与游戏体验结果图表']],
+    tang: ['team/tang_xuan.webp', 'square', ['Tang Xuan', '唐炫'], ['Photo of Tang Xuan', '唐炫的照片']],
+    bai: ['team/bai_jiarun.webp', 'square', ['Bai Jiarun', '白佳润'], ['Photo of Bai Jiarun', '白佳润的照片']],
+    video: ['video/cover.webp', 'wide', ['Gameplay video cover', '游戏演示视频封面'], ['Cover image for the Dream Repair Shop gameplay video', '梦境修补店游戏演示视频封面']],
+  },
+};
